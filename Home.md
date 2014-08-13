@@ -3,7 +3,7 @@
 ## Modelo de vista
 
 ### Login
-***
+
 ### Pagina principal
 * Noticias generales
 * Cursos
