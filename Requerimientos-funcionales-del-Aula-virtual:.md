@@ -19,8 +19,8 @@ a) **Usuario = estudiante**: Tendrá una vista a...
     inicialmente deberá inscribirse a un curso previamente creado, el cual saldrá en el    panel, con su respectivo link. 
 *    _Noticias_
     un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
-	    3) _Calendario_, un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
-            4) _Tareas pendientes_, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
+*     _Calendario_, un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
+*    _Tareas pendientes_, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
 
 ***
 
