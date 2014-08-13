@@ -1,7 +1,6 @@
 #Aula virtual wiki !
 ## Requerimientos Funcionales 
-![](C:\Users\pc-1\Desktop\engran.png)
-![](http://www.tribunahacker.com.ar/wp-content/uploads/2014/07/rellotge2.jpg)
+![](http://fotos.subefotos.com/36872a81e63ccfe83700326aab33fcfco.png)
 ###1.  Registro de estudiante
 ###2.  Login de estudiante
 ###3. Login de administrador
