@@ -23,4 +23,4 @@
 
 ## Modelo base de datos
 
-## Requerimientos funcionales del aula virtual[~](https://github.com/ESM-AulaVirtual/App/wiki/Requerimientos-funcionales-del-Aula-virtual)
+## [Requerimientos funcionales del aula virtual](https://github.com/ESM-AulaVirtual/App/wiki/Requerimientos-funcionales-del-Aula-virtual)
