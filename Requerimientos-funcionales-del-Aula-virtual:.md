@@ -10,7 +10,7 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
   atributo: privacidad
 
 ###3 - Login de administrador:
-ídem anterior, sólo que tendrá una vista general de los cursos, con la posibilidad de crear y administrarlos.
+Ídem anterior, sólo que tendrá una vista general de los cursos, con la posibilidad de crear y administrarlos.
 
 ###4 – Panel de control:
         a) usuario estudiante: tendrá una vista a 
