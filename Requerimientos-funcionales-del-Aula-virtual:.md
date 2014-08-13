@@ -23,9 +23,6 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 `
 ***
     b) **Usuario = administrador**: tendrá vista a:
-		* _Cursos_ 			
-                * _Noticias_
-		* _Calendario_
-		*_ Tareas pendientes_
+		* _Cursos_ * _Noticias_ * _Calendario_*_ Tareas pendientes_
 ***
 `
