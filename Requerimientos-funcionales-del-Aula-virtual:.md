@@ -22,6 +22,9 @@ a) **Usuario = estudiante**: tendrá una vista a
 `
 ***
 b) **Usuario = administrador**: tendrá vista a:
-		* _Cursos_ * _Noticias_ * _Calendario_*_ Tareas pendientes_
+*    _Cursos_
+*    _Noticias_
+*    _Calendario_
+*    _Tareas pendientes_
 ***
 `
