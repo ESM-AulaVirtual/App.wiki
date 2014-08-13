@@ -13,16 +13,15 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 Ídem anterior, sólo que tendrá una vista general de los cursos, con la posibilidad de crear y administrarlos.
 
 ###4 – Panel de control:
- a) usuario estudiante: tendrá una vista a 
-            1) Cursos Inicialmente, deberá inscribirse a un curso previamente creado, el cual saldrá en el panel, con su respectivo link.
- 	    2) Noticias, un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
-	    3) Calendario, un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
-            4) Tareas pendientes, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
-***
- 
-         b) usuario = administrador: tendrá vista a:
-		1) Cursos Tendrá 			
-                2) Noticias
-		3) Calendario
-		4) Tareas pendientes
+a) **Usuario = estudiante**: tendrá una vista a 
+            1) _Cursos_ , inicialmente deberá inscribirse a un curso previamente creado, el cual saldrá en el    panel, con su respectivo link.
+ 	    2) _Noticias_, un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
+	    3) _Calendario_, un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
+            4) _Tareas pendientes_, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
+
+b) **Usuario = administrador**: tendrá vista a:
+		1) _Cursos_ 			
+                2) _Noticias_
+		3) _Calendario_
+		4)_ Tareas pendientes_
 ***
