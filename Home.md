@@ -6,11 +6,11 @@
 
 ***
 
-* _Campo usuario_
-* _Campo contraseña_
-* _Registrar usuario_
-* _Clave perdida_
-* _Botón incio sesión_
+1. _Campo usuario_
+1.  _Campo contraseña_
+1. _Registrar usuario_
+1.  _Clave perdida_
+1.  _Botón incio sesión_
 
 ### Pagina principal
 
