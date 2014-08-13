@@ -14,7 +14,7 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 
 ###4 – Panel de control:
 ***
-**a)** **Usuario = estudiante**: Tendrá una vista a... 
+**a)** **Usuario - estudiante**: Tendrá una vista a... 
 *    **_Cursos_** 
     inicialmente deberá inscribirse a un curso previamente creado, el cual saldrá en el    panel, con su respectivo link. 
 *    **_Noticias_**
@@ -23,7 +23,7 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 *    **_Tareas pendientes_**,     un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
 
 ***
-**b)** **Usuario = administrador**: Tendrá vista a...
+**b)** **Usuario - administrador**: Tendrá vista a...
 *    **_Cursos_**
 *    **_Noticias_**
 *    **_Calendario_**
