@@ -1,5 +1,5 @@
 ![](http://fotos.subefotos.com/36872a81e63ccfe83700326aab33fcfco.png)
-###1 – Registro de estudiante:
+###1 - Registro de estudiante:
 Los estudiantes deben poder registrarse en el sistema, entregando información tal como nombre, rut, colegio, fecha nacimiento, mail, etc.
   categoría: evidente
   atributo: privacidad
@@ -12,7 +12,7 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 ###3 - Login de administrador:
 Ídem anterior, sólo que tendrá una vista general de los cursos, con la posibilidad de crear y administrarlos.
 
-###4 – Panel de control:
+###4 - Panel de control:
 ***
 **a)** **Usuario - estudiante**: Tendrá una vista a... 
 *    **_Cursos_** 
