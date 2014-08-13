@@ -1,1 +1,0 @@
-#4 ![](http://www.tribunahacker.com.ar/wp-content/uploads/2014/07/rellotge2.jpg)
