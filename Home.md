@@ -2,7 +2,10 @@
 
 ## Modelo de vista
 
-### Login ***
+### Login 
+
+***
+
 * _Campo usuario_
 * _Campo contraseña_
 * _Registrar usuario_
@@ -10,6 +13,9 @@
 * _Botón incio sesión_
 
 ### Pagina principal
+
+***
+
 * _Noticias generales_
 * _Cursos_
 * _Tareas_
