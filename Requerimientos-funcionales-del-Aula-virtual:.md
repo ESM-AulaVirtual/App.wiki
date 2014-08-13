@@ -19,12 +19,13 @@ a) **Usuario = estudiante**: tendrá una vista a
  	    2) _Noticias_, un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
 	    3) _Calendario_, un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
             4) _Tareas pendientes_, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
-`
+
 ***
-b) **Usuario = administrador**: tendrá vista a:
+
+b) **Usuario = administrador**: Tendrá vista a...
 *    _Cursos_
 *    _Noticias_
 *    _Calendario_
 *    _Tareas pendientes_
+
 ***
-`
