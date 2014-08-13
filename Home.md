@@ -7,19 +7,19 @@
 ***
 
 1. **_Campo usuario_**
-1.  _Campo contraseña_
-1. _Registrar usuario_
-1.  _Clave perdida_
-1.  _Botón incio sesión_
+1.  **_Campo contraseña_**
+1. **_Registrar usuario_**
+1.  **_Clave perdida_**
+1.  **_Botón incio sesión_**
 
 ### Pagina principal
 
 ***
 
-* _Noticias generales_
-* _Cursos_
-* _Tareas_
-* _Calendario_
+1. **_Noticias generales_**
+1. **_Cursos_**
+1. **_Tareas_**
+1. **_Calendario_**
 
 ## Modelo base de datos
 
