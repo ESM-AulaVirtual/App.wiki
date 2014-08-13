@@ -8,6 +8,7 @@
 * _Registrar usuario_
 * _Clave perdida_
 * _Botón incio sesión_
+
 ### Pagina principal
 * _Noticias generales_
 * _Cursos_
