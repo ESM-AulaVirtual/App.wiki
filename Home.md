@@ -6,7 +6,7 @@
 
 ***
 
-1. ** _Campo usuario_ **
+1. **_Campo usuario_**
 1.  _Campo contraseña_
 1. _Registrar usuario_
 1.  _Clave perdida_
