@@ -14,20 +14,19 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 
 ###4 – Panel de control:
 ***
-a) **Usuario = estudiante**: Tendrá una vista a... 
-*    _Cursos_ 
+** a) Usuario = estudiante**: Tendrá una vista a... 
+*    **_Cursos_** 
     inicialmente deberá inscribirse a un curso previamente creado, el cual saldrá en el    panel, con su respectivo link. 
-*    _Noticias_
+*    **_Noticias_**
     un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
-*     _Calendario_, un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
-*    _Tareas pendientes_, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
+*     **_Calendario_**,    un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
+*    **_Tareas pendientes_**,     un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
 
 ***
-
-b) **Usuario = administrador**: Tendrá vista a...
-*    _Cursos_
-*    _Noticias_
-*    _Calendario_
-*    _Tareas pendientes_
+** b) Usuario = administrador**: Tendrá vista a...
+*    **_Cursos_**
+*    **_Noticias_**
+*    **_Calendario_**
+*    **_Tareas pendientes_**
 
 ***
