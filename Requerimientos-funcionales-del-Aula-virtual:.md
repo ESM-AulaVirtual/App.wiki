@@ -13,7 +13,7 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 ídem anterior, sólo que tendrá una vista general de los cursos, con la posibilidad de crear y administrarlos.
 
 ###4 – Panel de control:
-  ##### a) usuario estudiante: tendrá una vista a 
+##### a) usuario estudiante: tendrá una vista a 
             1) Cursos Inicialmente, deberá inscribirse a un curso previamente creado, el cual saldrá en el panel, con su respectivo link.
  	    2) Noticias, un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
 	    3) Calendario, un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
