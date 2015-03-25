@@ -1,2 +1,0 @@
-Instalacion de sqlite3 siguiendo estas instrucciónes
-http://theplana.wordpress.com/2007/05/11/install-sqlite3-on-ubu/ntu
