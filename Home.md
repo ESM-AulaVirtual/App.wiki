@@ -8,3 +8,6 @@
 
 ## [Requerimientos funcionales del aula virtual](https://github.com/ESM-AulaVirtual/App/wiki/Requerimientos-funcionales-del-Aula-virtual)
 
+ 
+## [Investigacion](https://github.com/ESM-AulaVirtual/App/wiki/Investigacion)
+
