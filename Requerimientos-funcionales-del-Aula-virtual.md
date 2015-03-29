@@ -1,18 +1,11 @@
 ![](http://fotos.subefotos.com/36872a81e63ccfe83700326aab33fcfco.png)
-###1 - Registro de estudiante:
-Los estudiantes deben poder registrarse en el sistema, entregando información tal como nombre, rut, colegio, fecha nacimiento, mail, etc.
-  categoría: evidente
-  atributo: privacidad
+###1 - Registro de usuario:
+Los usuarios deben poder registrarse en el sistema, entregando información tal como nombre, rut, colegio, fecha nacimiento, e-mail, tipo de usuario.
+  
+###2 - Login de usuario:
+Debe contar con un sistema de login y logout para los usuarios, este debe verificar que tipo de usuarios son y debe mostrar el panel a o b dependiendo si es estudiante o tutor.
 
-###2 - Login de estudiante: 
-La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir una contraseña la cual será ingresada a futuro para ingresar a la respectiva cuenta, y así acceder a los respectivos cursos y material, etc. Queda a criterio los atributos (e-mail? Nombre?)
-  categoría: evidente
-  atributo: privacidad
-
-###3 - Login de administrador:
-Ídem anterior, sólo que tendrá una vista general de los cursos, con la posibilidad de crear y administrarlos.
-
-###4 - Panel de control:
+###3 - Panel de control:
 ***
 **a)** **Usuario - estudiante**: Tendrá una vista a... 
 *    **_Cursos_** 
@@ -20,10 +13,11 @@ La aplicación debe ofrecer una opción para ingresar como estudiante, y pedir u
 *    **_Noticias_**
     un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
 *     **_Calendario_**,    un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
-*    **_Tareas pendientes_**,     un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
+*    **_Tareas pendientes_**, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
 
 ***
-**b)** **Usuario - administrador**: Tendrá vista a...
+**b)** **Usuario: administrador**: 
+
 *    **_Cursos_**
 *    **_Noticias_**
 *    **_Calendario_**
