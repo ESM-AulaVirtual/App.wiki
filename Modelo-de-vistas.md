@@ -34,7 +34,7 @@
 ***
 1. **_Materia_**
 1. **_Guías_**
-1. **_Tareas**
+1. **_Tareas_**
 1. **_Consultas_**
 
-
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpa1/v/t35.0-12/11032211_10205766778349720_1201279884_o.jpg?oh=e804b5ce0d292ddfd084d0d575c982c7&oe=551A5DE3&__gda__=1427844942_3549c35f201f1dff44b67dcd9ef5944f)
