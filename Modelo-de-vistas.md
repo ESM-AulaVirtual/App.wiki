@@ -15,8 +15,9 @@
 1. **_Cursos_**
 1. **_Tareas_**
 1. **_Calendario_**
+# Vista principal 1
+![1]( https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xta1/v/t35.0-12/11099542_10205766778629727_2089975840_o.jpg?oh=6a7751ba2b39a810d6d49e0ad7e92ccd&oe=551A2BD6&__gda__=1427762678_6096d204e9b8a627d62c92ba1f3b0369)
 
-![]( https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xta1/v/t35.0-12/11099542_10205766778629727_2089975840_o.jpg?oh=6a7751ba2b39a810d6d49e0ad7e92ccd&oe=551A2BD6&__gda__=1427762678_6096d204e9b8a627d62c92ba1f3b0369)
+![Vista principal 1.1](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t35.0-12/11091016_10205766778669728_2011239165_o.jpg?oh=b5f3b70f8ea082d8e4a1df921b35cb30&oe=551A57C5&__gda__=1427837021_78bbd2b2f53577804c1d7612aa0f1a39)
 
-![Vista principal 1.2](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t35.0-12/11091016_10205766778669728_2011239165_o.jpg?oh=b5f3b70f8ea082d8e4a1df921b35cb30&oe=551A57C5&__gda__=1427837021_78bbd2b2f53577804c1d7612aa0f1a39)
-
+![Vista principal 1.2](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t35.0-12/11090652_10205766778709729_1256855970_o.jpg?oh=39f5d6e6208939268ad44d7da281a582&oe=551A2A12&__gda__=1427776330_7a33ccefefbf98905ab9510e99518abb)
