@@ -4,7 +4,7 @@
 ### Elegir un DBMS
 
 
-####[Modelo base de datos](https://github.com/ESM-AulaVirtual/App/wiki/Modelo base de datos)
+###[Modelo base de datos:](https://github.com/ESM-AulaVirtual/App/wiki/Modelo base de datos)
 
 ####[Requerimientos funcionales del Aula virtual](https://github.com/ESM-AulaVirtual/App/wiki/Requerimientos-funcionales-del-Aula-virtual)
 #### Requerimientos funcionales del aula virtual
