@@ -8,3 +8,13 @@
 1.  **_Botones redes sociales_**
 
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t35.0-12/11071273_10205766779189741_1613187447_o.jpg?oh=7af7fb1f0a7e1622851e5c262220f017&oe=551A090D&__gda__=1427772828_df610477ee36377733ddc8948d65ea00)
+
+### Pagina principal
+***
+1. **_Noticias generales_**
+1. **_Cursos_**
+1. **_Tareas_**
+1. **_Calendario_**
+
+![Vista principal]( https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xta1/v/t35.0-12/11099542_10205766778629727_2089975840_o.jpg?oh=6a7751ba2b39a810d6d49e0ad7e92ccd&oe=551A2BD6&__gda__=1427762678_6096d204e9b8a627d62c92ba1f3b0369)
+
