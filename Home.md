@@ -1,6 +1,6 @@
 
 #Aula virtual wiki !
-## [Modelo-de-vista] (https://github.com/ESM-AulaVirtual/App/wiki/Modelo-de-vistas)
+## [Modelo-de-vista] (https://github.com/ESM-AulaVirtual/App/wiki/Modelo de vistas)
 
 ### Pagina principal
 
