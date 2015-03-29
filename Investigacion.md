@@ -3,6 +3,8 @@
 
 ### Elegir un DBMS
 
+###[Requerimientos funcionales del Aula virtual](https://github.com/ESM-AulaVirtual/App/wiki/Requerimientos-funcionales-del-Aula-virtual)
+
 ### Modelo de datos:
 #### Requerimientos funcionales del aula virtual
 #### Estándares de denominación:
