@@ -24,5 +24,5 @@ Con el propósito de testear nuestra base de datos, así como también nuestra i
 
 ### Generar hábitos de estudio:
 Como el objetivo de la plataforma es generar hábitos de estudio en los alumnos, buscamos en algunos trabajos y papers. " hay que detallar mas lo que extragimos de estos"
-
+Autor: Ali Simsek - Jale  Balaban   
 http://files.eric.ed.gov/fulltext/ED542214.pdf
