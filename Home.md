@@ -1,5 +1,5 @@
 
-#Aula virtual wiki !
+#Wiki proyecto Aula virtual
 ## [Modelo de vista] (https://github.com/ESM-AulaVirtual/App/wiki/Modelo de vistas)
 
 
