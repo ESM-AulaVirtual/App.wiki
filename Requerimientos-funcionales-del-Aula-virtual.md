@@ -8,20 +8,18 @@ Debe contar con un sistema de login y logout para los usuarios, este debe verifi
 ###3 - Panel de control:
 ***
 **a)** **Usuario - estudiante**: Tendrá una vista a... 
-*    **_Cursos_** 
-    inicialmente deberá inscribirse a un curso previamente creado, el cual saldrá en el    panel, con su respectivo link. 
-*    **_Noticias_**
-    un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
-*     **_Calendario_**,    un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
-*    **_Tareas pendientes_**, un display que muestre las tareas pendientes,
+*    **_Cursos_**: inicialmente deberá inscribirse a un curso previamente creado, el cual saldrá en el    panel, con su respectivo link. 
+*    **_Noticias_**: un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
+*    **_Calendario_**: un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
+*    **_Tareas pendientes_**: un display que muestre las tareas pendientes,
 
 ***
 **b)** **Usuario: administrador**: 
 
-*    **_Cursos_**
-*    **_Noticias_**
-*    **_Calendario_**
-*    **_Tareas pendientes_**
+*    **_Cursos_**:
+*    **_Noticias_**:
+*    **_Calendario_**:
+*    **_Tareas pendientes_**:
 
 ***
 
