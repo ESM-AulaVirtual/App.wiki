@@ -6,7 +6,7 @@
 
 ###[Modelo base de datos:](https://github.com/ESM-AulaVirtual/App/wiki/Modelo base de datos)
 
-#### Requerimientos funcionales del aula virtual[-> ver aquí](https://github.com/ESM-AulaVirtual/App/wiki/Requerimientos-funcionales-del-Aula-virtual)
+#### Requerimientos funcionales del aula virtual[link](https://github.com/ESM-AulaVirtual/App/wiki/Requerimientos-funcionales-del-Aula-virtual)
 #### Estándares de denominación:
 Para la creación de la base de datos es necesario adoptar un protocolo de nombramiento especifico, esto para no presentar conflictos en el futuro al revisarla o si se requiere modificar en alguna vez. Luego de investigar encontramos un protocolo descrito en la pagina de un trabajador de oracle.En el link se encuentra la descripción de este en detalle.
 [Link protocolo](http://www.gplivna.eu/papers/naming_conventions.htm)
