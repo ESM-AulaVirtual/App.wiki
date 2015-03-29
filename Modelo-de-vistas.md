@@ -11,7 +11,9 @@
 
 ## Pagina principal
 ***
-1. **_Noticias generales_**
+1. **_Barra de notificaciones_**
+1. **_Mensajes_**
+1. **_Progreso tareas_**
 1. **_Cursos_**
 1. **_Tareas_**
 1. **_Calendario_**
@@ -27,3 +29,12 @@
 ### Vista principal 1.2
 
 ![Vista principal 1.2](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpt1/v/t35.0-12/11090652_10205766778709729_1256855970_o.jpg?oh=39f5d6e6208939268ad44d7da281a582&oe=551A2A12&__gda__=1427776330_7a33ccefefbf98905ab9510e99518abb)
+
+## Vista de Cursos
+***
+1. **_Materia_**
+1. **_Guías_**
+1. **_Tareas**
+1. **_Consultas_**
+
+
