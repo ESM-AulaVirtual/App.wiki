@@ -1,7 +1,10 @@
 # Log de investigaciones.
 
+
 ### Elegir un DBMS
+
 ### Modelo de datos:
+#### Requerimientos funcionales del aula virtual
 #### Estándares de denominación:
 Para la creación de la base de datos es necesario adoptar un protocolo de nombramiento especifico, esto para no presentar conflictos en el futuro al revisarla o si se requiere modificar en alguna vez. Luego de investigar encontramos un protocolo descrito en la pagina de un trabajador de oracle.En el link se encuentra la descripción de este en detalle.
 [Link protocolo](http://www.gplivna.eu/papers/naming_conventions.htm)
