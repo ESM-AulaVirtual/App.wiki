@@ -1,1 +1,1 @@
-![](http://es.tinypic.com/r/1zywiko)
+<a href="http://es.tinypic.com?ref=1zywiko" target="_blank"><img src="http://i62.tinypic.com/1zywiko.png" border="0" alt="Image and video hosting by TinyPic"></a>
