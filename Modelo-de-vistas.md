@@ -16,5 +16,5 @@
 1. **_Tareas_**
 1. **_Calendario_**
 
-![Vista principal]( https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xta1/v/t35.0-12/11099542_10205766778629727_2089975840_o.jpg?oh=6a7751ba2b39a810d6d49e0ad7e92ccd&oe=551A2BD6&__gda__=1427762678_6096d204e9b8a627d62c92ba1f3b0369)
+![]( https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xta1/v/t35.0-12/11099542_10205766778629727_2089975840_o.jpg?oh=6a7751ba2b39a810d6d49e0ad7e92ccd&oe=551A2BD6&__gda__=1427762678_6096d204e9b8a627d62c92ba1f3b0369)
 
