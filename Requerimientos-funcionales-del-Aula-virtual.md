@@ -13,7 +13,7 @@ Debe contar con un sistema de login y logout para los usuarios, este debe verifi
 *    **_Noticias_**
     un feed de noticias que muestra cualquier eventualidad en los temas de 					conversación respectivos a los cursos inscritos (algo así como un feed de twitter)
 *     **_Calendario_**,    un calendario que resalte el día en el que se cumplan plazos para actividades 				(tareas, etc) , y que muestre información relevante.
-*    **_Tareas pendientes_**, un display que muestre las tareas pendientes, en donde cada objeto sea una 				    tarea. 
+*    **_Tareas pendientes_**, un display que muestre las tareas pendientes,
 
 ***
 **b)** **Usuario: administrador**: 
@@ -24,3 +24,18 @@ Debe contar con un sistema de login y logout para los usuarios, este debe verifi
 *    **_Tareas pendientes_**
 
 ***
+
+###4 - Vista Cursos:
+*    **_Materia_**
+*    **_Guia_**
+*    **_Tareas_**
+*    **_Consultas_**
+
+
+###5 - Barra Navegación izquierda:
+*    **_Cursos_**
+
+###6 - Barra Navegación superior:
+*    **_Mensajes_**
+*    **_Notificación de tarea pendiente_**
+ 
