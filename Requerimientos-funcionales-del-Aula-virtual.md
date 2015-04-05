@@ -5,7 +5,7 @@ Los usuarios deben poder registrarse en el sistema, entregando información tal 
 ###2 - Login de usuario:
 Debe contar con un sistema de login y logout para los usuarios, este debe verificar que tipo de usuarios son y debe mostrar el panel a o b dependiendo si es estudiante o tutor.
 
-###3 - Panel de control:
+###3 - Vista principal ( ex panel de control) :
 ***
 **a)** **Usuario - estudiante**: Tendrá una vista a... 
 *    **_Cursos_**:  
@@ -24,16 +24,45 @@ Debe contar con un sistema de login y logout para los usuarios, este debe verifi
 ***
 
 ###4 - Vista Cursos:
+debe mostar acceso a los contenidos  siguientes:
 *    **_Materia_**
 *    **_Guia_**
 *    **_Tareas_**
-*    **_Consultas_**
+*    **_Consultas y noticias_**
 
 
 ###5 - Barra Navegación izquierda:
+debe mostrar
 *    **_Cursos_**
 
 ###6 - Barra Navegación superior:
-*    **_Mensajes_**
+debe mostrar:
+*    **_handler Mensajes_**
 *    **_Notificación de tarea pendiente_**
- 
+
+###7 - Agregar documento a curso:
+debe permitir lo siguiente:
+*    **_Nombre del documento:_**
+*    **_tipo de documento:_** ( guia tarea o materia)
+*    **_descripcion del documento breve:_**
+*    **_fecha_**( se pone de forma automática)
+
+###8 - Agregar curso:
+debe permitir lo siguiente:
+*    **_Nombre del curso:_**
+*    **_Año:_** 
+
+###9 - Agregar noticia a curso:
+debe permitir lo siguiente:
+*    **_topico:_** ( información de parte de los tutores, recordatorio evento próximo etc?)
+*    **_contenido de la noticia (lo que desea notificar):_**
+*    **_fecha_**( se debe pone de forma automática)
+
+###10 - Notificaciones:
+Cada vez que se suba una tarea, documento o se publique una noticia se debe notificar en una barra en el panel de control.
+
+###10 - respuesta a noticias (sistema de news feed) :
+debe permitir y poseer:
+*    **_remitente:_**: la respuesta debe almacenar el nombre del remitente en la base de datos
+*    **_fecha:_**: automatica
+*    **_cuadro de texto:_**: debe poder excribir en un cuadro de texto y enviarlo ( si eric es super obvio pero hay que mencionarlo)
